@@ -234,3 +234,22 @@ main{position:relative; z-index:2; max-width:860px; margin:0 auto; padding:10px 
   .gallery-grid img{height:200px;}
   .door-ring{width:40px; height:40px; margin:0 12px; border-width:5px;}
 }
+
+/* ===== 画面全体の回紋フレーム（二重線＋雷紋） ===== */
+.page-frame{position:fixed; inset:6px; z-index:80; pointer-events:none; border:1.5px solid rgba(217,164,65,.85);}
+.page-frame::before{content:""; position:absolute; inset:5px; border:1px solid rgba(217,164,65,.55);}
+.page-frame::after{content:""; position:absolute; inset:11px; border:1px solid rgba(217,164,65,.28);}
+.page-frame .fret{
+  position:absolute; top:16px; bottom:16px; width:15px; opacity:.75;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24'%3E%3Cpath d='M22 22 H2 V2 H22 V15 H9 V9 H17' fill='none' stroke='%23d9a441' stroke-width='2.4'/%3E%3C/svg%3E");
+  background-repeat:repeat-y; background-size:15px 15px; background-position:center top;
+}
+.page-frame .fret-left{left:15px;}
+.page-frame .fret-right{right:15px;}
+.page-frame .corner{position:absolute; width:17px; height:17px;}
+.page-frame .corner::before,.page-frame .corner::after{content:""; position:absolute; background:var(--gold); left:50%; top:50%;}
+.page-frame .corner::before{width:17px; height:2.5px; transform:translate(-50%,-50%);}
+.page-frame .corner::after{width:2.5px; height:17px; transform:translate(-50%,-50%);}
+.page-frame .c-tl{left:-3px; top:-3px;} .page-frame .c-tr{right:-3px; top:-3px;}
+.page-frame .c-bl{left:-3px; bottom:-3px;} .page-frame .c-br{right:-3px; bottom:-3px;}
+main,.site-header,.site-footer{padding-left:22px; padding-right:22px;}
