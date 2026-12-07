@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>中華街のヤバい奴ら | 中ヤバ公式サイト風</title>
+<meta name="description" content="ふわりキャラ図鑑のチャイナメンバー10人による、存在しないアニメ「中華街のヤバい奴ら」公式サイト風ファンサイト。">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<!-- 開幕演出：中華門の両開き扉 -->
+<div id="opening" aria-hidden="true">
+  <div class="door door-left"><div class="door-ring"></div></div>
+  <div class="door door-right"><div class="door-ring"></div></div>
+  <div class="opening-center">
+    <div class="seal">中ヤバ</div>
+    <p class="opening-title">中華街のヤバい奴ら</p>
+    <p class="opening-sub">まもなく開門</p>
+  </div>
+</div>
+
+<!-- 画面遷移演出：扉＋行き先の吊り看板 -->
+<div id="wipe" aria-hidden="true" class="hidden">
+  <div class="door door-left"><div class="door-ring"></div></div>
+  <div class="door door-right"><div class="door-ring"></div></div>
+  <div class="wipe-sign">
+    <span class="wipe-sign-string"></span>
+    <div class="wipe-sign-board" id="wipeSignText">CHARACTER</div>
+  </div>
+</div>
+
+<div class="bg-pattern" aria-hidden="true"></div>
+<div class="bg-flowers" aria-hidden="true">
+  <span class="flower f1"></span><span class="flower f2"></span>
+  <span class="flower f3"></span><span class="flower f4"></span>
+</div>
+
+<header class="site-header">
+  <nav class="lantern-nav" aria-label="メニュー">
+    <button class="lantern" type="button" data-go="story"><span class="lantern-cap"></span><span class="lantern-body">Story</span><span class="lantern-tassel"></span></button>
+    <button class="lantern" type="button" data-go="character"><span class="lantern-cap"></span><span class="lantern-body">Character</span><span class="lantern-tassel"></span></button>
+    <button class="lantern" type="button" data-go="gallery"><span class="lantern-cap"></span><span class="lantern-body">Gallery</span><span class="lantern-tassel"></span></button>
+    <button class="lantern" type="button" data-go="movie"><span class="lantern-cap"></span><span class="lantern-body">Movie</span><span class="lantern-tassel"></span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- TOP -->
+  <section class="screen active" id="screen-top">
+    <div class="hero">
+      <img class="hero-logo" src="images/logo.jpg" alt="中華街のヤバい奴ら ロゴ">
+      <p class="hero-catch">提灯の灯る路地の奥、<br>いちばんヤバい奴らが集う場所。</p>
+      <figure class="key-frame">
+        <img src="images/key.jpg" alt="中華街のヤバい奴ら キービジュアル">
+        <figcaption>中華街のヤバい奴ら ― 中ヤバ</figcaption>
+      </figure>
+      <div class="hero-news paper-mini">
+        <p class="news-label">NEWS</p>
+        <p>「中華街のヤバい奴ら」公式サイト風ページ、開門しました。</p>
+        <p>キャラクター10人の紹介を公開中。</p>
+      </div>
+      <button class="big-gate-btn" type="button" data-go="character">門をくぐる ― キャラクターへ</button>
+      <p class="fan-note">本サイトは非公式のファンメイドページです。キャラクターの権利は各作者に帰属します。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="screen" id="screen-story">
+    <h2 class="screen-title"><span class="title-en">Story</span><span class="title-ja">物語</span></h2>
+    <div class="paper-stack">
+      <div class="paper">
+        <p class="story-lead">ここは、提灯と炒飯の香りに包まれた中華街。</p>
+        <p>表の通りは観光客でにぎわうけれど、一歩路地に入れば話は別。怪しげな骨董屋、暗器使いの暗殺者、片付け屋、戦闘狂――一癖も二癖もある10人が、なぜかこの街に集まってしまった。</p>
+        <p>誰が呼んだわけでもない。誰が束ねるわけでもない。それでも事件が起きれば全員が顔を出し、騒ぎが起きれば全員が首を突っ込む。</p>
+        <p>地元での呼び名はただひとつ。</p>
+        <p class="story-punch">「中華街のヤバい奴ら」――略して、中ヤバ。</p>
+        <p class="story-note">※ あらすじは仮のものです。正式な物語が決まり次第、差し替えます。</p>
+      </div>
+    </div>
+    <button class="back-btn" type="button" data-go="top">トップへ戻る</button>
+  </section>
+
+  <!-- CHARACTER -->
+  <section class="screen" id="screen-character">
+    <h2 class="screen-title"><span class="title-en">Character</span><span class="title-ja">登場人物</span></h2>
+    <div class="char-picker" id="charPicker" role="tablist" aria-label="キャラクター選択"></div>
+    <div class="paper-stack char-paper-wrap">
+      <div class="paper char-paper">
+        <div class="char-texts">
+          <h3 class="char-name-v" id="charName">インホァ</h3>
+          <p class="char-desc-v" id="charDesc"></p>
+        </div>
+        <img class="char-full" id="charFull" src="images/inhoa.jpg" alt="">
+      </div>
+    </div>
+    <div class="char-nav">
+      <button class="mini-btn" type="button" id="charPrev">前の人物</button>
+      <p class="char-count" id="charCount">1 / 10</p>
+      <button class="mini-btn" type="button" id="charNext">次の人物</button>
+    </div>
+    <div class="paper-stack char-profile-wrap">
+      <div class="paper char-profile">
+        <h3 class="profile-title">プロフィール</h3>
+        <dl class="profile-list" id="charProfile"></dl>
+        <p class="profile-note" id="charNote"></p>
+      </div>
+    </div>
+    <button class="back-btn" type="button" data-go="top">トップへ戻る</button>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="screen" id="screen-gallery">
+    <h2 class="screen-title"><span class="title-en">Gallery</span><span class="title-ja">画廊</span></h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <button class="back-btn" type="button" data-go="top">トップへ戻る</button>
+  </section>
+
+  <!-- MOVIE -->
+  <section class="screen" id="screen-movie">
+    <h2 class="screen-title"><span class="title-en">Movie</span><span class="title-ja">映像</span></h2>
+    <div class="movie-frame">
+      <img id="movieSlide" src="images/key.jpg" alt="ティザースライド">
+      <div class="movie-badge">TEASER SLIDE</div>
+    </div>
+    <p class="movie-text">PVは鋭意制作中 ― COMING SOON</p>
+    <p class="movie-sub">かわりに、登場人物たちのティザースライドを上映中です。</p>
+    <button class="back-btn" type="button" data-go="top">トップへ戻る</button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="footer-title">中華街のヤバい奴ら</p>
+  <p>登場キャラクター：インホァ（サクラサク）／苏辰宇（残機）／塘坂蒿（さにむさん）／天子（ヒカリ）／郭紫華（ゆんゆん）／柳璃蛇（是が非）／流彼（おしまいだらけ！）／央亜蘭（西陣織）／麗華（おれうなぎ食いてえ）／李美霞（残機）</p>
+  <p>出典：ふわりキャラ図鑑</p>
+</footer>
+
+<div id="lightbox" class="hidden" role="dialog" aria-label="画像拡大">
+  <img id="lightboxImg" src="" alt="">
+  <p class="lightbox-cap" id="lightboxCap"></p>
+  <button class="lightbox-close" type="button" id="lightboxClose">閉じる</button>
+</div>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
